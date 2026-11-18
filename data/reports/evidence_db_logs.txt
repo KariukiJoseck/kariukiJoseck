@@ -1,0 +1,113 @@
+--- CLUSTER RUNS ---
+[
+  {
+    "run_id": 1,
+    "algorithm": "KMeans",
+    "k": 4,
+    "random_seed": 42,
+    "silhouette_score": 0.04837982356548309,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:01:56.355066+00:00"
+  },
+  {
+    "run_id": 2,
+    "algorithm": "KMeans",
+    "k": 6,
+    "random_seed": 42,
+    "silhouette_score": 0.0423157699406147,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:01:56.963696+00:00"
+  },
+  {
+    "run_id": 3,
+    "algorithm": "KMeans",
+    "k": 8,
+    "random_seed": 42,
+    "silhouette_score": 0.038610223680734634,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:01:59.056780+00:00"
+  },
+  {
+    "run_id": 4,
+    "algorithm": "KMeans",
+    "k": 10,
+    "random_seed": 42,
+    "silhouette_score": 0.039650749415159225,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:02:01.775376+00:00"
+  },
+  {
+    "run_id": 5,
+    "algorithm": "KMeans",
+    "k": 12,
+    "random_seed": 42,
+    "silhouette_score": 0.035074926912784576,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:02:06.234449+00:00"
+  },
+  {
+    "run_id": 6,
+    "algorithm": "KMeans",
+    "k": 4,
+    "random_seed": 42,
+    "silhouette_score": 0.04837982356548309,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:23:42.348733+00:00"
+  },
+  {
+    "run_id": 7,
+    "algorithm": "KMeans",
+    "k": 6,
+    "random_seed": 42,
+    "silhouette_score": 0.0423157699406147,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:23:43.341161+00:00"
+  },
+  {
+    "run_id": 8,
+    "algorithm": "KMeans",
+    "k": 8,
+    "random_seed": 42,
+    "silhouette_score": 0.038610223680734634,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:23:44.454792+00:00"
+  },
+  {
+    "run_id": 9,
+    "algorithm": "KMeans",
+    "k": 10,
+    "random_seed": 42,
+    "silhouette_score": 0.039650749415159225,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:23:45.882409+00:00"
+  },
+  {
+    "run_id": 10,
+    "algorithm": "KMeans",
+    "k": 12,
+    "random_seed": 42,
+    "silhouette_score": 0.035074926912784576,
+    "sample_size": 400,
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "created_at": "2026-11-18T18:23:47.343284+00:00"
+  }
+]
+--- QUERY LOGS ---
+[
+  {
+    "query_id": 1,
+    "query_text": "reducing memory footprint of large language models",
+    "result_count": 5,
+    "duration_ms": 1205.253599997377,
+    "created_at": "2026-11-18T18:17:48.074993+00:00"
+  }
+]

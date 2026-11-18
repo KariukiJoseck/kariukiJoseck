@@ -1,0 +1,72 @@
+cd "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+cd "F:\Github"
+cd "[200~C:\tech~"
+cd "C:\tech"
+git clone "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+git config --global username "Kariuki Joseck"
+git config --global user.name "Joseck Kariuki"
+git config --global user.email kariukijocek@gmail.com
+git config --global core.editor "code --wait"
+git config --global -e
+git config --global core.autocrlf true
+mkdir Cybertron
+cd Cybertron
+git init
+open.git
+open .git
+ls
+ls -a
+open .git
+\h
+git config -h
+open.git
+echo hello > file1.txt
+echo hello > file2.txt
+git status
+git add .
+git status
+echo world >> file1.txt
+git status
+git add file1.txt
+git status
+git commit
+ls
+git rm file2.txt
+git status
+git mv main.js file1.js
+git mv main.js file1.txt
+git status
+git status
+.git
+git config --list
+git init
+git status
+git log --oneline
+git branch
+git init
+git rev-parse --show-toplevel
+git rm-r --cached
+git rm -r --cached
+git init
+git status
+[4;3R
+cd "C:/Users/ADMIN/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp"
+[15;3R
+source venv/Scripts/activate
+python cli.py init-db
+python cli.py ingest --categories cs.LG cs.CL cs.AI cs.CC math.OC --date-from 2026-01-01 --date-to 2026-11-15 --page-size 100 --max-results 400
+python cli.py status
+tail -n 20 data/logs/pipeline.log
+python cli.py embed --batch-size 16
+python cli.py cluster --k-values 4 6 8 10 12
+python cli.py embed --batch-size 4 --max-length 256
+python cli.py embed --batch-size 4 --max-length 256
+python cli.py embed --batch-size 4 --max-length 256
+python cli.py cluster --k-values 4 6 8 10 12
+python cli.py inspect-cluster --cluster-id 0 --top-n 6
+python cli.py inspect-cluster --cluster-id 1 --top-n 6
+python cli.py search "reducing memory footprint of large language models" --top-k 5
+python cli.py evaluate --k-values 4 6 8 10 12 --sample-queries 25 --top-k 5
+python -c "import sqlite3, json; conn = sqlite3.connect('data/literature.db'); conn.row_factory = sqlite3.Row; print('--- CLUSTER RUNS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM cluster_runs').fetchall()], indent=2)); print('--- QUERY LOGS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM query_logs ORDER BY query_id DESC LIMIT 10').fetchall()], indent=2))" > data/reports/evidence_db_logs.txt
+tail -n 60 data/logs/pipeline.log > data/reports/evidence_pipeline_log.txt
+history -a

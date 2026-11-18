@@ -1,0 +1,73 @@
+    1  cd "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+    2  cd "F:\Github"
+    3  cd "[200~C:\tech~"
+    4  cd "C:\tech"
+    5  git clone "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+    6  git config --global username "Kariuki Joseck"
+    7  git config --global user.name "Joseck Kariuki"
+    8  git config --global user.email kariukijocek@gmail.com
+    9  git config --global core.editor "code --wait"
+   10  git config --global -e
+   11  git config --global core.autocrlf true
+   12  mkdir Cybertron
+   13  cd Cybertron
+   14  git init
+   15  open.git
+   16  open .git
+   17  ls
+   18  ls -a
+   19  open .git
+   20  \h
+   21  git config -h
+   22  open.git
+   23  echo hello > file1.txt
+   24  echo hello > file2.txt
+   25  git status
+   26  git add .
+   27  git status
+   28  echo world >> file1.txt
+   29  git status
+   30  git add file1.txt
+   31  git status
+   32  git commit
+   33  ls
+   34  git rm file2.txt
+   35  git status
+   36  git mv main.js file1.js
+   37  git mv main.js file1.txt
+   38  git status
+   39  git status
+   40  .git
+   41  git config --list
+   42  git init
+   43  git status
+   44  git log --oneline
+   45  git branch
+   46  git init
+   47  git rev-parse --show-toplevel
+   48  git rm-r --cached
+   49  git rm -r --cached
+   50  git init
+   51  git status
+   52  [4;3R
+   53  cd "C:/Users/ADMIN/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp"
+   54  [15;3R
+   55  source venv/Scripts/activate
+   56  python cli.py init-db
+   57  python cli.py ingest --categories cs.LG cs.CL cs.AI cs.CC math.OC --date-from 2026-01-01 --date-to 2026-11-15 --page-size 100 --max-results 400
+   58  python cli.py status
+   59  tail -n 20 data/logs/pipeline.log
+   60  python cli.py embed --batch-size 16
+   61  python cli.py cluster --k-values 4 6 8 10 12
+   62  python cli.py embed --batch-size 4 --max-length 256
+   63  python cli.py embed --batch-size 4 --max-length 256
+   64  python cli.py embed --batch-size 4 --max-length 256
+   65  python cli.py cluster --k-values 4 6 8 10 12
+   66  python cli.py inspect-cluster --cluster-id 0 --top-n 6
+   67  python cli.py inspect-cluster --cluster-id 1 --top-n 6
+   68  python cli.py search "reducing memory footprint of large language models" --top-k 5
+   69  python cli.py evaluate --k-values 4 6 8 10 12 --sample-queries 25 --top-k 5
+   70  python -c "import sqlite3, json; conn = sqlite3.connect('data/literature.db'); conn.row_factory = sqlite3.Row; print('--- CLUSTER RUNS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM cluster_runs').fetchall()], indent=2)); print('--- QUERY LOGS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM query_logs ORDER BY query_id DESC LIMIT 10').fetchall()], indent=2))" > data/reports/evidence_db_logs.txt
+   71  tail -n 60 data/logs/pipeline.log > data/reports/evidence_pipeline_log.txt
+   72  history -a
+   73  history > data/reports/session_commands.txt

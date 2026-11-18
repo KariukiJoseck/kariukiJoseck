@@ -1,0 +1,949 @@
+[4] dist=0.2779 | 2611.19779 | cs.AI
+    Read Before You Fit: Text-Derived Constraints for Discovering Differential Equations from Noisy Biological Data
+[5] dist=0.2826 | 2611.19719 | cs.SE cs.CR cs.LG
+    Found, but Not Fixed : From Software Vulnerability Discovery to Fixes with Iterative LLM Pipelines
+[6] dist=0.2898 | 2611.19448 | cs.SE cs.AI
+    CLEW: Log-Anchored Backward Tracing for Root-Cause Code Localization
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py inspect-cluster --cluster-id 1 --top-n 6
+
+Cluster 1 (run_id=1, size=104)
+Descriptive Terms: model, models, based, policy, learning, training, language, data
+------------------------------------------------------------------------
+[1] dist=0.2676 | 2611.20016 | cs.AI cs.LG
+    GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment
+[2] dist=0.2700 | 2611.19588 | cs.LG cs.AI
+    PBit1: One Programmable P-Bit per Parameter - A Finite-Control Representation of Pretrained Networks
+[3] dist=0.2730 | 2611.19127 | cs.LG cs.CL
+    Empowering Masked Diffusion Models to Self-Correct with Leave-One-Out Transformers
+[4] dist=0.2731 | 2611.19871 | cs.AI cs.LG
+    Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning
+[5] dist=0.2767 | 2611.20174 | cs.LG
+    Weights & Caches: LLMs Can Program Tabular Foundation Models
+[6] dist=0.2807 | 2611.19747 | cs.CV cs.AI
+    How Far Is Too Far? Object Recognition Declines Monotonically with Semantic Distance
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py search "reducing memory footprint of large language models" --top-k 5
+2026-11-18 21:16:29 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 4979.28it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Found 5 ranked papers in 1205.25 ms:
+------------------------------------------------------------------------
+[1] Score: 0.7106 | Cluster 3 | 2611.19085
+    Title:      DynaDFlash: Dynamic Feature Projection for Block Diffusion Speculators
+    Date/Cats:  2026-11-14 | cs.LG
+    URL:        http://arxiv.org/abs/2611.19085v1
+    Abstract:   DFlash trains a parallel draft model on hidden features from its target model. Inspired by the previous work of DFlare that introduced per layer combinations of target hidden states, we test whether context dependent weighting of these stat...
+
+[2] Score: 0.7031 | Cluster 3 | 2611.19151
+    Title:      MarineSparkLM-4B: A Lightweight Language Model for Marine and Offshore Engineering Built by Parameter-Efficient Adaptation
+    Date/Cats:  2026-11-14 | cs.CL cs.AI
+    URL:        http://arxiv.org/abs/2611.19151v1
+    Abstract:   Marine and offshore engineering text is spread across preprints, open-access journals, encyclopedias and institutional documents, and the amount of it is small by pretraining standards. We ask how far a lightweight language model for marine...
+
+[3] Score: 0.7009 | Cluster 1 | 2611.20216
+    Title:      FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages
+    Date/Cats:  2026-11-15 | cs.CL
+    URL:        http://arxiv.org/abs/2611.20216v1
+    Abstract:   Subword tokenizers assume that meaningful linguistic units can be recovered by splitting text at learned boundaries, an assumption better suited to concatenative morphology than to Semitic root-and-pattern systems. The challenge is acute fo...
+
+[4] Score: 0.6973 | Cluster 3 | 2611.19304
+    Title:      A Backdoor Trigger Is Legible in Fine-Tune Weights
+    Date/Cats:  2026-11-14 | cs.LG
+    URL:        http://arxiv.org/abs/2611.19304v1
+    Abstract:   A backdoored language model behaves normally until a trigger phrase appears in its input. Every published method for recovering such a trigger runs the model. We show the trigger is legible in the weights alone: a static statistic reads a f...
+
+[5] Score: 0.6970 | Cluster 0 | 2611.19072
+    Title:      Nahual: A Sequence Model for Language and Atoms
+    Date/Cats:  2026-11-14 | cs.LG cs.AI cs.CL physics.chem-ph
+    URL:        http://arxiv.org/abs/2611.19072v1
+    Abstract:   Generative models play a rapidly growing role in the design and simulation of molecules. The most widely used applications of generative models are in large language models (LLMs), owing to the natural flexibility of language for specifying...
+
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py evaluate --k-values 4 6 8 10 12 --sample-queries 25 --top-k 5
+2026-11-18 21:23:42 | INFO     | src.clustering | ClusterRun #6 | k=4 | silhouette=0.0484 | inertia=48.46 | time=0.793s
+2026-11-18 21:23:43 | INFO     | src.clustering | ClusterRun #7 | k=6 | silhouette=0.0423 | inertia=46.67 | time=0.995s
+2026-11-18 21:23:44 | INFO     | src.clustering | ClusterRun #8 | k=8 | silhouette=0.0386 | inertia=45.34 | time=1.120s
+2026-11-18 21:23:45 | INFO     | src.clustering | ClusterRun #9 | k=10 | silhouette=0.0397 | inertia=44.25 | time=1.413s
+2026-11-18 21:23:47 | INFO     | src.clustering | ClusterRun #10 | k=12 | silhouette=0.0351 | inertia=43.47 | time=1.454s
+2026-11-18 21:24:20 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 575.07it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "dataset": {
+    "total_papers": 400,
+    "valid_embeddings": 400,
+    "missing_vectors": 0,
+    "embedding_dimension": 768,
+    "vectors_file_mb": 1.17
+  },
+  "clustering": {
+    "tested_k": [
+      {
+        "k": 4,
+        "run_id": 6,
+        "silhouette_score": 0.0484,
+        "inertia": 48.46,
+        "duration_s": 0.793
+      },
+      {
+        "k": 6,
+        "run_id": 7,
+        "silhouette_score": 0.0423,
+        "inertia": 46.67,
+        "duration_s": 0.995
+      },
+      {
+        "k": 8,
+        "run_id": 8,
+        "silhouette_score": 0.0386,
+        "inertia": 45.34,
+        "duration_s": 1.12
+      },
+      {
+        "k": 10,
+        "run_id": 9,
+        "silhouette_score": 0.0397,
+        "inertia": 44.25,
+        "duration_s": 1.413
+      },
+      {
+        "k": 12,
+        "run_id": 10,
+        "silhouette_score": 0.0351,
+        "inertia": 43.47,
+        "duration_s": 1.454
+      }
+    ],
+    "selected_k": 4,
+    "best_silhouette_score": 0.0484,
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "size": 106,
+        "top_terms": [
+          "learning",
+          "models",
+          "model",
+          "data",
+          "training",
+          "ai"
+        ],
+        "representative_title": "Program Distillation: Transferring LLM Capability from System 2 to System 0"
+      },
+      {
+        "cluster_id": 1,
+        "size": 104,
+        "top_terms": [
+          "model",
+          "models",
+          "based",
+          "policy",
+          "learning",
+          "training"
+        ],
+        "representative_title": "GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment"
+      },
+      {
+        "cluster_id": 2,
+        "size": 68,
+        "top_terms": [
+          "time",
+          "set",
+          "convex",
+          "control",
+          "optimal",
+          "bound"
+        ],
+        "representative_title": "Sharp Gaussian Approximation for Q-Learning"
+      },
+      {
+        "cluster_id": 3,
+        "size": 122,
+        "top_terms": [
+          "model",
+          "models",
+          "agents",
+          "data",
+          "agent",
+          "ai"
+        ],
+        "representative_title": "Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction Following -- Benefits, Costs, Failures, and the Calibration of the Measuring Instrument Itself"
+      }
+    ]
+  },
+  "retrieval_benchmark": {
+    "evaluated_queries": 25,
+    "top_k": 5,
+    "scibert": {
+      "precision_at_k": 0.24,
+      "mrr_at_k": 0.5233,
+      "avg_query_ms": 654.49
+    },
+    "tfidf": {
+      "precision_at_k": 0.248,
+      "mrr_at_k": 0.3813,
+      "avg_query_ms": 18.61,
+      "fit_seconds": 6.439
+    }
+  },
+  "process_memory_mb": 386.63,
+  "qualitative_samples": [
+    {
+      "query": "reducing GPU memory usage when training deep neural architectures",
+      "scibert_top3": [
+        {
+          "title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
+          "score": 0.6838,
+          "cluster": 1
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.6769,
+          "cluster": 3
+        },
+        {
+          "title": "DynaDFlash: Dynamic Feature Projection for Block Diffusion Speculators",
+          "score": 0.6758,
+          "cluster": 3
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+          "score": 0.1165
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.1078
+        },
+        {
+          "title": "Improving fine-grained expressivity of graph neural networks",
+          "score": 0.103
+        }
+      ]
+    },
+    {
+      "query": "learning effective representations without human labeled training examples",
+      "scibert_top3": [
+        {
+          "title": "Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning",
+          "score": 0.7005,
+          "cluster": 1
+        },
+        {
+          "title": "Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics",
+          "score": 0.694,
+          "cluster": 0
+        },
+        {
+          "title": "FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages",
+          "score": 0.6928,
+          "cluster": 1
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
+          "score": 0.1021
+        },
+        {
+          "title": "A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech",
+          "score": 0.0963
+        },
+        {
+          "title": "Ambiguous Examples Help, But Full Data Wins: Revisiting Dataset Cartography for Extractive Adversarial QA",
+          "score": 0.0941
+        }
+      ]
+    },
+    {
+      "query": "convergence guarantees for iterative mathematical optimization methods",
+      "scibert_top3": [
+        {
+          "title": "Augmented Lagrangian methods with Nesterov acceleration for convex optimization with nonlinear inequality constraints",
+          "score": 0.6883,
+          "cluster": 2
+        },
+        {
+          "title": "First-order smoothed exact-penalty methods for equality-constrained regularized nonconvex optimization",
+          "score": 0.6724,
+          "cluster": 2
+        },
+        {
+          "title": "Global Hyperbolicity Criterion for Regular Sub-Lorentzian Manifolds",
+          "score": 0.6654,
+          "cluster": 2
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
+          "score": 0.0917
+        },
+        {
+          "title": "Soft-constrained Schr\u00f6dinger bridge for generative AI: numerical algorithms and approximation guarantees",
+          "score": 0.0765
+        },
+        {
+          "title": "Set-based State Estimation for Unknown Dynamical Systems from Noisy Output Data with Probabilistic Guarantees",
+          "score": 0.0658
+        }
+      ]
+    }
+  ]
+}
+
+Plots and full JSON saved inside data/reports/.
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python -c "import sqlite3, json; conn = sqlite3.connect('data/literature.db'); conn.row_factory = sqlite3.Row; print('--- CLUSTER RUNS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM cluster_runs').fetchall()], indent=2)); print('--- QUERY LOGS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM query_logs ORDER BY query_id DESC LIMIT 10').fetchall()], indent=2))" > data/reports/evidence_db_logs.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ tail -n 60 data/logs/pipeline.log > data/reports/evidence_pipeline_log.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ history -a
+history > data/reports/session_commands.txt
+cp ~/.bash_history data/reports/all_bash_history.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing
+$ [4;3R
+bash: [4: command not found
+bash: 3R: command not found
+
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing
+$ cd "C:/Users/ADMIN/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp"
+
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ [15;3R
+bash: [15: command not found
+bash: 3R: command not found
+
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ source venv/Scripts/activate
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py init-db
+Database initialized successfully.
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py ingest --categories cs.LG cs.CL cs.AI cs.CC math.OC --date-from 2026-01-01 --date-to 2026-11-15 --page-size 100 --max-results 400
+2026-11-18 18:52:51 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:cs.CL OR cat:cs.AI OR cat:cs.CC OR cat:math.OC) AND submittedDate:[202601010000 TO 202611152359]', start=0, page_size=100, max_records=400
+2026-11-18 18:53:31 | INFO     | src.ingest | Ingestion complete: pages=4, fetched=400, inserted=400, duplicates=0, rejected=0
+Ingestion finished: IngestionStats(fetched=400, inserted=400, duplicates=0, rejected=0, pages=4)
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py status
+{'papers': 400, 'embeddings': 0, 'cluster_runs': 0, 'queries': 0}
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ tail -n 20 data/logs/pipeline.log
+2026-11-18 17:07:48 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:48 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:48 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:48 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 1-2 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 3-4 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 5-6 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Generated 6 new 8-d embeddings in 0.06s (total=6).
+2026-11-18 17:07:49 | INFO     | src.clustering | ClusterRun #1 | k=2 | silhouette=0.5556 | inertia=2.00 | time=0.714s
+2026-11-18 17:07:49 | INFO     | src.clustering | ClusterRun #2 | k=3 | silhouette=1.0000 | inertia=0.00 | time=0.103s
+2026-11-18 17:07:49 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:49 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:49 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=3, max_records=6
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-11-18 17:07:50 | INFO     | src.ingest | Reached end of available results (6).
+2026-11-18 17:07:50 | INFO     | src.ingest | Ingestion complete: pages=2, fetched=6, inserted=3, duplicates=3, rejected=0
+2026-11-18 18:52:51 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:cs.CL OR cat:cs.AI OR cat:cs.CC OR cat:math.OC) AND submittedDate:[202601010000 TO 202611152359]', start=0, page_size=100, max_records=400
+2026-11-18 18:53:31 | INFO     | src.ingest | Ingestion complete: pages=4, fetched=400, inserted=400, duplicates=0, rejected=0
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py embed --batch-size 16
+2026-11-18 18:58:57 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 649.67it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-11-18 19:03:38 | INFO     | src.embedder | Encoded batch 1-16 / 400
+2026-11-18 19:04:25 | INFO     | src.embedder | Encoded batch 17-32 / 400
+2026-11-18 19:05:07 | INFO     | src.embedder | Encoded batch 33-48 / 400
+2026-11-18 19:05:54 | INFO     | src.embedder | Encoded batch 49-64 / 400
+2026-11-18 19:07:00 | INFO     | src.embedder | Encoded batch 65-80 / 400
+2026-11-18 19:08:06 | INFO     | src.embedder | Encoded batch 81-96 / 400
+2026-11-18 19:08:55 | INFO     | src.embedder | Encoded batch 97-112 / 400
+2026-11-18 19:09:38 | INFO     | src.embedder | Encoded batch 113-128 / 400
+2026-11-18 19:10:31 | INFO     | src.embedder | Encoded batch 129-144 / 400
+2026-11-18 19:11:26 | INFO     | src.embedder | Encoded batch 145-160 / 400
+2026-11-18 19:12:16 | INFO     | src.embedder | Encoded batch 161-176 / 400
+2026-11-18 19:13:13 | INFO     | src.embedder | Encoded batch 177-192 / 400
+2026-11-18 19:13:47 | INFO     | src.embedder | Encoded batch 193-208 / 400
+2026-11-18 19:14:27 | INFO     | src.embedder | Encoded batch 209-224 / 400
+2026-11-18 19:15:10 | INFO     | src.embedder | Encoded batch 225-240 / 400
+Error: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 83951616 bytes.
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py cluster --k-values 4 6 8 10 12
+OpenBLAS error: Memory allocation still failed after 10 retries, giving up.
+Op(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py embed --batch-size 4 --max-length 256
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\OneDrive\Desktop\Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing\semantic-lit-nlp\cli.py", line 212, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\ADMIN\OneDrive\Desktop\Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing\semantic-lit-nlp\cli.py", line 57, in main
+    p_embed = sub.add_parser("embed", help="Generate SciBERT document embeddings.")
+  File "C:\Python314\Lib\argparse.py", line 1258, in add_parser
+    raise ValueError(f'conflicting subparser: {name}')
+ValueError: conflicting subparser: embed
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py embed --batch-size 4 --max-length 256
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py embed --batch-size 4 --max-length 256
+2026-11-18 20:20:21 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 4423.01it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-11-18 20:21:27 | INFO     | src.embedder | Saved batch 1-4 / 400 (total stored=4)
+2026-11-18 20:21:40 | INFO     | src.embedder | Saved batch 5-8 / 400 (total stored=8)
+2026-11-18 20:21:47 | INFO     | src.embedder | Saved batch 9-12 / 400 (total stored=12)
+2026-11-18 20:21:54 | INFO     | src.embedder | Saved batch 13-16 / 400 (total stored=16)
+2026-11-18 20:22:02 | INFO     | src.embedder | Saved batch 17-20 / 400 (total stored=20)
+2026-11-18 20:22:14 | INFO     | src.embedder | Saved batch 21-24 / 400 (total stored=24)
+2026-11-18 20:22:22 | INFO     | src.embedder | Saved batch 25-28 / 400 (total stored=28)
+2026-11-18 20:22:34 | INFO     | src.embedder | Saved batch 29-32 / 400 (total stored=32)
+2026-11-18 20:23:06 | INFO     | src.embedder | Saved batch 33-36 / 400 (total stored=36)
+2026-11-18 20:23:40 | INFO     | src.embedder | Saved batch 37-40 / 400 (total stored=40)
+2026-11-18 20:23:57 | INFO     | src.embedder | Saved batch 41-44 / 400 (total stored=44)
+2026-11-18 20:24:08 | INFO     | src.embedder | Saved batch 45-48 / 400 (total stored=48)
+2026-11-18 20:24:16 | INFO     | src.embedder | Saved batch 49-52 / 400 (total stored=52)
+2026-11-18 20:24:27 | INFO     | src.embedder | Saved batch 53-56 / 400 (total stored=56)
+2026-11-18 20:24:38 | INFO     | src.embedder | Saved batch 57-60 / 400 (total stored=60)
+2026-11-18 20:24:50 | INFO     | src.embedder | Saved batch 61-64 / 400 (total stored=64)
+2026-11-18 20:25:01 | INFO     | src.embedder | Saved batch 65-68 / 400 (total stored=68)
+2026-11-18 20:25:11 | INFO     | src.embedder | Saved batch 69-72 / 400 (total stored=72)
+2026-11-18 20:25:24 | INFO     | src.embedder | Saved batch 73-76 / 400 (total stored=76)
+2026-11-18 20:25:40 | INFO     | src.embedder | Saved batch 77-80 / 400 (total stored=80)
+2026-11-18 20:25:51 | INFO     | src.embedder | Saved batch 81-84 / 400 (total stored=84)
+2026-11-18 20:26:07 | INFO     | src.embedder | Saved batch 85-88 / 400 (total stored=88)
+2026-11-18 20:26:18 | INFO     | src.embedder | Saved batch 89-92 / 400 (total stored=92)
+2026-11-18 20:26:26 | INFO     | src.embedder | Saved batch 93-96 / 400 (total stored=96)
+2026-11-18 20:26:36 | INFO     | src.embedder | Saved batch 97-100 / 400 (total stored=100)
+2026-11-18 20:26:45 | INFO     | src.embedder | Saved batch 101-104 / 400 (total stored=104)
+2026-11-18 20:26:59 | INFO     | src.embedder | Saved batch 105-108 / 400 (total stored=108)
+2026-11-18 20:27:10 | INFO     | src.embedder | Saved batch 109-112 / 400 (total stored=112)
+2026-11-18 20:27:20 | INFO     | src.embedder | Saved batch 113-116 / 400 (total stored=116)
+2026-11-18 20:27:30 | INFO     | src.embedder | Saved batch 117-120 / 400 (total stored=120)
+2026-11-18 20:27:40 | INFO     | src.embedder | Saved batch 121-124 / 400 (total stored=124)
+2026-11-18 20:27:54 | INFO     | src.embedder | Saved batch 125-128 / 400 (total stored=128)
+2026-11-18 20:28:03 | INFO     | src.embedder | Saved batch 129-132 / 400 (total stored=132)
+2026-11-18 20:28:14 | INFO     | src.embedder | Saved batch 133-136 / 400 (total stored=136)
+2026-11-18 20:28:26 | INFO     | src.embedder | Saved batch 137-140 / 400 (total stored=140)
+2026-11-18 20:28:38 | INFO     | src.embedder | Saved batch 141-144 / 400 (total stored=144)
+2026-11-18 20:28:50 | INFO     | src.embedder | Saved batch 145-148 / 400 (total stored=148)
+2026-11-18 20:29:01 | INFO     | src.embedder | Saved batch 149-152 / 400 (total stored=152)
+2026-11-18 20:29:16 | INFO     | src.embedder | Saved batch 153-156 / 400 (total stored=156)
+2026-11-18 20:29:33 | INFO     | src.embedder | Saved batch 157-160 / 400 (total stored=160)
+2026-11-18 20:29:48 | INFO     | src.embedder | Saved batch 161-164 / 400 (total stored=164)
+2026-11-18 20:29:59 | INFO     | src.embedder | Saved batch 165-168 / 400 (total stored=168)
+2026-11-18 20:30:12 | INFO     | src.embedder | Saved batch 169-172 / 400 (total stored=172)
+2026-11-18 20:30:26 | INFO     | src.embedder | Saved batch 173-176 / 400 (total stored=176)
+2026-11-18 20:30:34 | INFO     | src.embedder | Saved batch 177-180 / 400 (total stored=180)
+2026-11-18 20:30:44 | INFO     | src.embedder | Saved batch 181-184 / 400 (total stored=184)
+2026-11-18 20:30:53 | INFO     | src.embedder | Saved batch 185-188 / 400 (total stored=188)
+2026-11-18 20:31:04 | INFO     | src.embedder | Saved batch 189-192 / 400 (total stored=192)
+2026-11-18 20:31:15 | INFO     | src.embedder | Saved batch 193-196 / 400 (total stored=196)
+2026-11-18 20:31:29 | INFO     | src.embedder | Saved batch 197-200 / 400 (total stored=200)
+2026-11-18 20:31:42 | INFO     | src.embedder | Saved batch 201-204 / 400 (total stored=204)
+2026-11-18 20:32:01 | INFO     | src.embedder | Saved batch 205-208 / 400 (total stored=208)
+2026-11-18 20:32:11 | INFO     | src.embedder | Saved batch 209-212 / 400 (total stored=212)
+2026-11-18 20:32:20 | INFO     | src.embedder | Saved batch 213-216 / 400 (total stored=216)
+2026-11-18 20:32:37 | INFO     | src.embedder | Saved batch 217-220 / 400 (total stored=220)
+2026-11-18 20:32:51 | INFO     | src.embedder | Saved batch 221-224 / 400 (total stored=224)
+2026-11-18 20:33:06 | INFO     | src.embedder | Saved batch 225-228 / 400 (total stored=228)
+2026-11-18 20:33:24 | INFO     | src.embedder | Saved batch 229-232 / 400 (total stored=232)
+2026-11-18 20:33:39 | INFO     | src.embedder | Saved batch 233-236 / 400 (total stored=236)
+2026-11-18 20:34:35 | INFO     | src.embedder | Saved batch 237-240 / 400 (total stored=240)
+2026-11-18 20:35:27 | INFO     | src.embedder | Saved batch 241-244 / 400 (total stored=244)
+2026-11-18 20:35:45 | INFO     | src.embedder | Saved batch 245-248 / 400 (total stored=248)
+2026-11-18 20:35:58 | INFO     | src.embedder | Saved batch 249-252 / 400 (total stored=252)
+2026-11-18 20:36:06 | INFO     | src.embedder | Saved batch 253-256 / 400 (total stored=256)
+2026-11-18 20:36:16 | INFO     | src.embedder | Saved batch 257-260 / 400 (total stored=260)
+2026-11-18 20:36:27 | INFO     | src.embedder | Saved batch 261-264 / 400 (total stored=264)
+2026-11-18 20:36:38 | INFO     | src.embedder | Saved batch 265-268 / 400 (total stored=268)
+2026-11-18 20:36:54 | INFO     | src.embedder | Saved batch 269-272 / 400 (total stored=272)
+2026-11-18 20:37:06 | INFO     | src.embedder | Saved batch 273-276 / 400 (total stored=276)
+2026-11-18 20:37:16 | INFO     | src.embedder | Saved batch 277-280 / 400 (total stored=280)
+2026-11-18 20:37:24 | INFO     | src.embedder | Saved batch 281-284 / 400 (total stored=284)
+2026-11-18 20:37:32 | INFO     | src.embedder | Saved batch 285-288 / 400 (total stored=288)
+2026-11-18 20:37:39 | INFO     | src.embedder | Saved batch 289-292 / 400 (total stored=292)
+2026-11-18 20:37:49 | INFO     | src.embedder | Saved batch 293-296 / 400 (total stored=296)
+2026-11-18 20:38:03 | INFO     | src.embedder | Saved batch 297-300 / 400 (total stored=300)
+2026-11-18 20:38:20 | INFO     | src.embedder | Saved batch 301-304 / 400 (total stored=304)
+2026-11-18 20:38:29 | INFO     | src.embedder | Saved batch 305-308 / 400 (total stored=308)
+2026-11-18 20:38:42 | INFO     | src.embedder | Saved batch 309-312 / 400 (total stored=312)
+2026-11-18 20:39:08 | INFO     | src.embedder | Saved batch 313-316 / 400 (total stored=316)
+2026-11-18 20:39:31 | INFO     | src.embedder | Saved batch 317-320 / 400 (total stored=320)
+2026-11-18 20:39:43 | INFO     | src.embedder | Saved batch 321-324 / 400 (total stored=324)
+2026-11-18 20:39:54 | INFO     | src.embedder | Saved batch 325-328 / 400 (total stored=328)
+2026-11-18 20:40:04 | INFO     | src.embedder | Saved batch 329-332 / 400 (total stored=332)
+2026-11-18 20:40:12 | INFO     | src.embedder | Saved batch 333-336 / 400 (total stored=336)
+2026-11-18 20:40:21 | INFO     | src.embedder | Saved batch 337-340 / 400 (total stored=340)
+2026-11-18 20:40:28 | INFO     | src.embedder | Saved batch 341-344 / 400 (total stored=344)
+2026-11-18 20:40:36 | INFO     | src.embedder | Saved batch 345-348 / 400 (total stored=348)
+2026-11-18 20:40:43 | INFO     | src.embedder | Saved batch 349-352 / 400 (total stored=352)
+2026-11-18 20:40:50 | INFO     | src.embedder | Saved batch 353-356 / 400 (total stored=356)
+2026-11-18 20:41:00 | INFO     | src.embedder | Saved batch 357-360 / 400 (total stored=360)
+2026-11-18 20:41:10 | INFO     | src.embedder | Saved batch 361-364 / 400 (total stored=364)
+2026-11-18 20:41:18 | INFO     | src.embedder | Saved batch 365-368 / 400 (total stored=368)
+2026-11-18 20:41:27 | INFO     | src.embedder | Saved batch 369-372 / 400 (total stored=372)
+2026-11-18 20:41:41 | INFO     | src.embedder | Saved batch 373-376 / 400 (total stored=376)
+2026-11-18 20:41:51 | INFO     | src.embedder | Saved batch 377-380 / 400 (total stored=380)
+2026-11-18 20:42:03 | INFO     | src.embedder | Saved batch 381-384 / 400 (total stored=384)
+2026-11-18 20:42:14 | INFO     | src.embedder | Saved batch 385-388 / 400 (total stored=388)
+2026-11-18 20:42:24 | INFO     | src.embedder | Saved batch 389-392 / 400 (total stored=392)
+2026-11-18 20:42:37 | INFO     | src.embedder | Saved batch 393-396 / 400 (total stored=396)
+2026-11-18 20:42:46 | INFO     | src.embedder | Saved batch 397-400 / 400 (total stored=400)
+2026-11-18 20:42:46 | INFO     | src.embedder | Generated 400 new 768-d embeddings in 1292.93s (total=400).
+Embedding finished: EmbeddingStats(newly_encoded=400, total_embeddings=400, dimension=768, duration_seconds=1292.932629300005, vectors_path=WindowsPath('C:/Users/ADMIN/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp/data/embeddings/allenai__scibert_scivocab_uncased_vectors.npy'))
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py cluster --k-values 4 6 8 10 12
+2026-11-18 21:01:56 | INFO     | src.clustering | ClusterRun #1 | k=4 | silhouette=0.0484 | inertia=48.46 | time=3.197s
+2026-11-18 21:01:58 | INFO     | src.clustering | ClusterRun #2 | k=6 | silhouette=0.0423 | inertia=46.67 | time=1.859s
+2026-11-18 21:02:00 | INFO     | src.clustering | ClusterRun #3 | k=8 | silhouette=0.0386 | inertia=45.34 | time=2.631s
+2026-11-18 21:02:03 | INFO     | src.clustering | ClusterRun #4 | k=10 | silhouette=0.0397 | inertia=44.25 | time=2.553s
+2026-11-18 21:02:06 | INFO     | src.clustering | ClusterRun #5 | k=12 | silhouette=0.0351 | inertia=43.47 | time=2.804s
+
+K-Means Evaluation Summary:
+  run_id=1   | k=4   | silhouette=0.0484 | time=3.197s
+  run_id=2   | k=6   | silhouette=0.0423 | time=1.859s
+  run_id=3   | k=8   | silhouette=0.0386 | time=2.631s
+  run_id=4   | k=10  | silhouette=0.0397 | time=2.553s
+  run_id=5   | k=12  | silhouette=0.0351 | time=2.804s
+
+Best k=4 (run_id=1, silhouette=0.0484)
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py inspect-cluster --cluster-id 0 --top-n 6
+
+Cluster 0 (run_id=1, size=106)
+Descriptive Terms: learning, models, model, data, training, ai, based, language
+------------------------------------------------------------------------
+[1] dist=0.2602 | 2611.19461 | cs.AI
+    Program Distillation: Transferring LLM Capability from System 2 to System 0
+[2] dist=0.2745 | 2611.19825 | cs.LG
+    Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning
+[3] dist=0.2768 | 2611.19072 | cs.LG cs.AI cs.CL physics.chem-ph
+    Nahual: A Sequence Model for Language and Atoms
+[4] dist=0.2779 | 2611.19779 | cs.AI
+    Read Before You Fit: Text-Derived Constraints for Discovering Differential Equations from Noisy Biological Data
+[5] dist=0.2826 | 2611.19719 | cs.SE cs.CR cs.LG
+    Found, but Not Fixed : From Software Vulnerability Discovery to Fixes with Iterative LLM Pipelines
+[6] dist=0.2898 | 2611.19448 | cs.SE cs.AI
+    CLEW: Log-Anchored Backward Tracing for Root-Cause Code Localization
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py inspect-cluster --cluster-id 1 --top-n 6
+
+Cluster 1 (run_id=1, size=104)
+Descriptive Terms: model, models, based, policy, learning, training, language, data
+------------------------------------------------------------------------
+[1] dist=0.2676 | 2611.20016 | cs.AI cs.LG
+    GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment
+[2] dist=0.2700 | 2611.19588 | cs.LG cs.AI
+    PBit1: One Programmable P-Bit per Parameter - A Finite-Control Representation of Pretrained Networks
+[3] dist=0.2730 | 2611.19127 | cs.LG cs.CL
+    Empowering Masked Diffusion Models to Self-Correct with Leave-One-Out Transformers
+[4] dist=0.2731 | 2611.19871 | cs.AI cs.LG
+    Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning
+[5] dist=0.2767 | 2611.20174 | cs.LG
+    Weights & Caches: LLMs Can Program Tabular Foundation Models
+[6] dist=0.2807 | 2611.19747 | cs.CV cs.AI
+    How Far Is Too Far? Object Recognition Declines Monotonically with Semantic Distance
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py search "reducing memory footprint of large language models" --top-k 5
+2026-11-18 21:16:29 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 4979.28it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Found 5 ranked papers in 1205.25 ms:
+------------------------------------------------------------------------
+[1] Score: 0.7106 | Cluster 3 | 2611.19085
+    Title:      DynaDFlash: Dynamic Feature Projection for Block Diffusion Speculators
+    Date/Cats:  2026-11-14 | cs.LG
+    URL:        http://arxiv.org/abs/2611.19085v1
+    Abstract:   DFlash trains a parallel draft model on hidden features from its target model. Inspired by the previous work of DFlare that introduced per layer combinations of target hidden states, we test whether context dependent weighting of these stat...
+
+[2] Score: 0.7031 | Cluster 3 | 2611.19151
+    Title:      MarineSparkLM-4B: A Lightweight Language Model for Marine and Offshore Engineering Built by Parameter-Efficient Adaptation
+    Date/Cats:  2026-11-14 | cs.CL cs.AI
+    URL:        http://arxiv.org/abs/2611.19151v1
+    Abstract:   Marine and offshore engineering text is spread across preprints, open-access journals, encyclopedias and institutional documents, and the amount of it is small by pretraining standards. We ask how far a lightweight language model for marine...
+
+[3] Score: 0.7009 | Cluster 1 | 2611.20216
+    Title:      FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages
+    Date/Cats:  2026-11-15 | cs.CL
+    URL:        http://arxiv.org/abs/2611.20216v1
+    Abstract:   Subword tokenizers assume that meaningful linguistic units can be recovered by splitting text at learned boundaries, an assumption better suited to concatenative morphology than to Semitic root-and-pattern systems. The challenge is acute fo...
+
+[4] Score: 0.6973 | Cluster 3 | 2611.19304
+    Title:      A Backdoor Trigger Is Legible in Fine-Tune Weights
+    Date/Cats:  2026-11-14 | cs.LG
+    URL:        http://arxiv.org/abs/2611.19304v1
+    Abstract:   A backdoored language model behaves normally until a trigger phrase appears in its input. Every published method for recovering such a trigger runs the model. We show the trigger is legible in the weights alone: a static statistic reads a f...
+
+[5] Score: 0.6970 | Cluster 0 | 2611.19072
+    Title:      Nahual: A Sequence Model for Language and Atoms
+    Date/Cats:  2026-11-14 | cs.LG cs.AI cs.CL physics.chem-ph
+    URL:        http://arxiv.org/abs/2611.19072v1
+    Abstract:   Generative models play a rapidly growing role in the design and simulation of molecules. The most widely used applications of generative models are in large language models (LLMs), owing to the natural flexibility of language for specifying...
+
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python cli.py evaluate --k-values 4 6 8 10 12 --sample-queries 25 --top-k 5
+2026-11-18 21:23:42 | INFO     | src.clustering | ClusterRun #6 | k=4 | silhouette=0.0484 | inertia=48.46 | time=0.793s
+2026-11-18 21:23:43 | INFO     | src.clustering | ClusterRun #7 | k=6 | silhouette=0.0423 | inertia=46.67 | time=0.995s
+2026-11-18 21:23:44 | INFO     | src.clustering | ClusterRun #8 | k=8 | silhouette=0.0386 | inertia=45.34 | time=1.120s
+2026-11-18 21:23:45 | INFO     | src.clustering | ClusterRun #9 | k=10 | silhouette=0.0397 | inertia=44.25 | time=1.413s
+2026-11-18 21:23:47 | INFO     | src.clustering | ClusterRun #10 | k=12 | silhouette=0.0351 | inertia=43.47 | time=1.454s
+2026-11-18 21:24:20 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 575.07it/s]
+[transformers] BertModel LOAD REPORT from: allenai/scibert_scivocab_uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "dataset": {
+    "total_papers": 400,
+    "valid_embeddings": 400,
+    "missing_vectors": 0,
+    "embedding_dimension": 768,
+    "vectors_file_mb": 1.17
+  },
+  "clustering": {
+    "tested_k": [
+      {
+        "k": 4,
+        "run_id": 6,
+        "silhouette_score": 0.0484,
+        "inertia": 48.46,
+        "duration_s": 0.793
+      },
+      {
+        "k": 6,
+        "run_id": 7,
+        "silhouette_score": 0.0423,
+        "inertia": 46.67,
+        "duration_s": 0.995
+      },
+      {
+        "k": 8,
+        "run_id": 8,
+        "silhouette_score": 0.0386,
+        "inertia": 45.34,
+        "duration_s": 1.12
+      },
+      {
+        "k": 10,
+        "run_id": 9,
+        "silhouette_score": 0.0397,
+        "inertia": 44.25,
+        "duration_s": 1.413
+      },
+      {
+        "k": 12,
+        "run_id": 10,
+        "silhouette_score": 0.0351,
+        "inertia": 43.47,
+        "duration_s": 1.454
+      }
+    ],
+    "selected_k": 4,
+    "best_silhouette_score": 0.0484,
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "size": 106,
+        "top_terms": [
+          "learning",
+          "models",
+          "model",
+          "data",
+          "training",
+          "ai"
+        ],
+        "representative_title": "Program Distillation: Transferring LLM Capability from System 2 to System 0"
+      },
+      {
+        "cluster_id": 1,
+        "size": 104,
+        "top_terms": [
+          "model",
+          "models",
+          "based",
+          "policy",
+          "learning",
+          "training"
+        ],
+        "representative_title": "GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment"
+      },
+      {
+        "cluster_id": 2,
+        "size": 68,
+        "top_terms": [
+          "time",
+          "set",
+          "convex",
+          "control",
+          "optimal",
+          "bound"
+        ],
+        "representative_title": "Sharp Gaussian Approximation for Q-Learning"
+      },
+      {
+        "cluster_id": 3,
+        "size": 122,
+        "top_terms": [
+          "model",
+          "models",
+          "agents",
+          "data",
+          "agent",
+          "ai"
+        ],
+        "representative_title": "Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction Following -- Benefits, Costs, Failures, and the Calibration of the Measuring Instrument Itself"
+      }
+    ]
+  },
+  "retrieval_benchmark": {
+    "evaluated_queries": 25,
+    "top_k": 5,
+    "scibert": {
+      "precision_at_k": 0.24,
+      "mrr_at_k": 0.5233,
+      "avg_query_ms": 654.49
+    },
+    "tfidf": {
+      "precision_at_k": 0.248,
+      "mrr_at_k": 0.3813,
+      "avg_query_ms": 18.61,
+      "fit_seconds": 6.439
+    }
+  },
+  "process_memory_mb": 386.63,
+  "qualitative_samples": [
+    {
+      "query": "reducing GPU memory usage when training deep neural architectures",
+      "scibert_top3": [
+        {
+          "title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
+          "score": 0.6838,
+          "cluster": 1
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.6769,
+          "cluster": 3
+        },
+        {
+          "title": "DynaDFlash: Dynamic Feature Projection for Block Diffusion Speculators",
+          "score": 0.6758,
+          "cluster": 3
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+          "score": 0.1165
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.1078
+        },
+        {
+          "title": "Improving fine-grained expressivity of graph neural networks",
+          "score": 0.103
+        }
+      ]
+    },
+    {
+      "query": "learning effective representations without human labeled training examples",
+      "scibert_top3": [
+        {
+          "title": "Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning",
+          "score": 0.7005,
+          "cluster": 1
+        },
+        {
+          "title": "Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics",
+          "score": 0.694,
+          "cluster": 0
+        },
+        {
+          "title": "FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages",
+          "score": 0.6928,
+          "cluster": 1
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
+          "score": 0.1021
+        },
+        {
+          "title": "A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech",
+          "score": 0.0963
+        },
+        {
+          "title": "Ambiguous Examples Help, But Full Data Wins: Revisiting Dataset Cartography for Extractive Adversarial QA",
+          "score": 0.0941
+        }
+      ]
+    },
+    {
+      "query": "convergence guarantees for iterative mathematical optimization methods",
+      "scibert_top3": [
+        {
+          "title": "Augmented Lagrangian methods with Nesterov acceleration for convex optimization with nonlinear inequality constraints",
+          "score": 0.6883,
+          "cluster": 2
+        },
+        {
+          "title": "First-order smoothed exact-penalty methods for equality-constrained regularized nonconvex optimization",
+          "score": 0.6724,
+          "cluster": 2
+        },
+        {
+          "title": "Global Hyperbolicity Criterion for Regular Sub-Lorentzian Manifolds",
+          "score": 0.6654,
+          "cluster": 2
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
+          "score": 0.0917
+        },
+        {
+          "title": "Soft-constrained Schr\u00f6dinger bridge for generative AI: numerical algorithms and approximation guarantees",
+          "score": 0.0765
+        },
+        {
+          "title": "Set-based State Estimation for Unknown Dynamical Systems from Noisy Output Data with Probabilistic Guarantees",
+          "score": 0.0658
+        }
+      ]
+    }
+  ]
+}
+
+Plots and full JSON saved inside data/reports/.
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ python -c "import sqlite3, json; conn = sqlite3.connect('data/literature.db'); conn.row_factory = sqlite3.Row; print('--- CLUSTER RUNS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM cluster_runs').fetchall()], indent=2)); print('--- QUERY LOGS ---'); print(json.dumps([dict(r) for r in conn.execute('SELECT * FROM query_logs ORDER BY query_id DESC LIMIT 10').fetchall()], indent=2))" > data/reports/evidence_db_logs.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ tail -n 60 data/logs/pipeline.log > data/reports/evidence_pipeline_log.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)
+$ history -a
+history > data/reports/session_commands.txt
+cp ~/.bash_history data/reports/all_bash_history.txt
+(venv) 
+ADMIN@JOSECK-1005M7W UCRT64 ~/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp (master)

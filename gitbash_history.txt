@@ -1,0 +1,61 @@
+    1  cd "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+    2  cd "F:\Github"
+    3  cd "[200~C:\tech~"
+    4  cd "C:\tech"
+    5  git clone "https://github.com/mosh-hamedani/python-projects-for-beginners.git"
+    6  git config --global username "Kariuki Joseck"
+    7  git config --global user.name "Joseck Kariuki"
+    8  git config --global user.email kariukijocek@gmail.com
+    9  git config --global core.editor "code --wait"
+   10  git config --global -e
+   11  git config --global core.autocrlf true
+   12  mkdir Cybertron
+   13  cd Cybertron
+   14  git init
+   15  open.git
+   16  open .git
+   17  ls
+   18  ls -a
+   19  open .git
+   20  \h
+   21  git config -h
+   22  open.git
+   23  echo hello > file1.txt
+   24  echo hello > file2.txt
+   25  git status
+   26  git add .
+   27  git status
+   28  echo world >> file1.txt
+   29  git status
+   30  git add file1.txt
+   31  git status
+   32  git commit
+   33  ls
+   34  git rm file2.txt
+   35  git status
+   36  git mv main.js file1.js
+   37  git mv main.js file1.txt
+   38  git status
+   39  git status
+   40  .git
+   41  git config --list
+   42  git init
+   43  git status
+   44  git log --oneline
+   45  git branch
+   46  git init
+   47  git rev-parse --show-toplevel
+   48  git rm-r --cached
+   49  git rm -r --cached
+   50  git init
+   51  git status
+   52  cd "C:/Users/ADMIN/OneDrive/Desktop/Semantic_Mapping_and_Clustering_of_Academic_Literature_Using_Natural_Language_Processing/semantic-lit-nlp"
+   53  pytest -v
+   54  pytest
+   55  [200~source venv/Scripts/activate~
+   56  source venv/Scripts/activate
+   57  python -m pytest -v
+   58  ;3R[6;6Rpython -m pytest -v
+   59  python -m pytest -v
+   60  RRhistory > gitbash_history.txt
+   61  history > gitbash_history.txt
