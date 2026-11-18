@@ -1,10 +1,4 @@
 venv/
 __pycache__/
 *.pyc
-.pytest_cache/
-data/literature.db
-data/embeddings/*.npy
-data/logs/*.log
-data/logs/*.json
-data/reports/*.png
-data/reports/*.json
+.env

@@ -1,0 +1,224 @@
+{
+  "dataset": {
+    "total_papers": 400,
+    "valid_embeddings": 400,
+    "missing_vectors": 0,
+    "embedding_dimension": 768,
+    "vectors_file_mb": 1.17
+  },
+  "clustering": {
+    "tested_k": [
+      {
+        "k": 4,
+        "run_id": 6,
+        "silhouette_score": 0.0484,
+        "inertia": 48.46,
+        "duration_s": 0.793
+      },
+      {
+        "k": 6,
+        "run_id": 7,
+        "silhouette_score": 0.0423,
+        "inertia": 46.67,
+        "duration_s": 0.995
+      },
+      {
+        "k": 8,
+        "run_id": 8,
+        "silhouette_score": 0.0386,
+        "inertia": 45.34,
+        "duration_s": 1.12
+      },
+      {
+        "k": 10,
+        "run_id": 9,
+        "silhouette_score": 0.0397,
+        "inertia": 44.25,
+        "duration_s": 1.413
+      },
+      {
+        "k": 12,
+        "run_id": 10,
+        "silhouette_score": 0.0351,
+        "inertia": 43.47,
+        "duration_s": 1.454
+      }
+    ],
+    "selected_k": 4,
+    "best_silhouette_score": 0.0484,
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "size": 106,
+        "top_terms": [
+          "learning",
+          "models",
+          "model",
+          "data",
+          "training",
+          "ai"
+        ],
+        "representative_title": "Program Distillation: Transferring LLM Capability from System 2 to System 0"
+      },
+      {
+        "cluster_id": 1,
+        "size": 104,
+        "top_terms": [
+          "model",
+          "models",
+          "based",
+          "policy",
+          "learning",
+          "training"
+        ],
+        "representative_title": "GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment"
+      },
+      {
+        "cluster_id": 2,
+        "size": 68,
+        "top_terms": [
+          "time",
+          "set",
+          "convex",
+          "control",
+          "optimal",
+          "bound"
+        ],
+        "representative_title": "Sharp Gaussian Approximation for Q-Learning"
+      },
+      {
+        "cluster_id": 3,
+        "size": 122,
+        "top_terms": [
+          "model",
+          "models",
+          "agents",
+          "data",
+          "agent",
+          "ai"
+        ],
+        "representative_title": "Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction Following -- Benefits, Costs, Failures, and the Calibration of the Measuring Instrument Itself"
+      }
+    ]
+  },
+  "retrieval_benchmark": {
+    "evaluated_queries": 25,
+    "top_k": 5,
+    "scibert": {
+      "precision_at_k": 0.24,
+      "mrr_at_k": 0.5233,
+      "avg_query_ms": 654.49
+    },
+    "tfidf": {
+      "precision_at_k": 0.248,
+      "mrr_at_k": 0.3813,
+      "avg_query_ms": 18.61,
+      "fit_seconds": 6.439
+    }
+  },
+  "process_memory_mb": 386.63,
+  "qualitative_samples": [
+    {
+      "query": "reducing GPU memory usage when training deep neural architectures",
+      "scibert_top3": [
+        {
+          "title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
+          "score": 0.6838,
+          "cluster": 1
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.6769,
+          "cluster": 3
+        },
+        {
+          "title": "DynaDFlash: Dynamic Feature Projection for Block Diffusion Speculators",
+          "score": 0.6758,
+          "cluster": 3
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+          "score": 0.1165
+        },
+        {
+          "title": "IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation",
+          "score": 0.1078
+        },
+        {
+          "title": "Improving fine-grained expressivity of graph neural networks",
+          "score": 0.103
+        }
+      ]
+    },
+    {
+      "query": "learning effective representations without human labeled training examples",
+      "scibert_top3": [
+        {
+          "title": "Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning",
+          "score": 0.7005,
+          "cluster": 1
+        },
+        {
+          "title": "Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics",
+          "score": 0.694,
+          "cluster": 0
+        },
+        {
+          "title": "FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages",
+          "score": 0.6928,
+          "cluster": 1
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
+          "score": 0.1021
+        },
+        {
+          "title": "A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech",
+          "score": 0.0963
+        },
+        {
+          "title": "Ambiguous Examples Help, But Full Data Wins: Revisiting Dataset Cartography for Extractive Adversarial QA",
+          "score": 0.0941
+        }
+      ]
+    },
+    {
+      "query": "convergence guarantees for iterative mathematical optimization methods",
+      "scibert_top3": [
+        {
+          "title": "Augmented Lagrangian methods with Nesterov acceleration for convex optimization with nonlinear inequality constraints",
+          "score": 0.6883,
+          "cluster": 2
+        },
+        {
+          "title": "First-order smoothed exact-penalty methods for equality-constrained regularized nonconvex optimization",
+          "score": 0.6724,
+          "cluster": 2
+        },
+        {
+          "title": "Global Hyperbolicity Criterion for Regular Sub-Lorentzian Manifolds",
+          "score": 0.6654,
+          "cluster": 2
+        }
+      ],
+      "tfidf_top3": [
+        {
+          "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
+          "score": 0.0917
+        },
+        {
+          "title": "Soft-constrained Schr\u00f6dinger bridge for generative AI: numerical algorithms and approximation guarantees",
+          "score": 0.0765
+        },
+        {
+          "title": "Set-based State Estimation for Unknown Dynamical Systems from Noisy Output Data with Probabilistic Guarantees",
+          "score": 0.0658
+        }
+      ]
+    }
+  ]
+}

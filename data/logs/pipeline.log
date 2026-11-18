@@ -1,0 +1,217 @@
+2026-11-18 16:27:27 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:math.OC)', start=0, page_size=100, max_records=3
+2026-11-18 16:27:27 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:27 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:27 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:27 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:27 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:27 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:27 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-11-18 16:27:27 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-11-18 16:27:27 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-11-18 16:27:27 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:27 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=0, duplicates=3, rejected=0
+2026-11-18 16:27:28 | INFO     | src.ingest | Starting ingestion: query='cat:cs.AI', start=0, page_size=100, max_records=1
+2026-11-18 16:27:28 | WARNING  | src.ingest | Rejected malformed record arxiv_id='2601.99999': Empty abstract
+2026-11-18 16:27:28 | INFO     | src.ingest | Reached end of available results (1).
+2026-11-18 16:27:28 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=1, inserted=0, duplicates=0, rejected=1
+2026-11-18 16:27:29 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:29 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:29 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:29 | INFO     | src.embedder | Encoded batch 1-2 / 3
+2026-11-18 16:27:29 | INFO     | src.embedder | Encoded batch 3-3 / 3
+2026-11-18 16:27:29 | INFO     | src.embedder | Generated 3 new 8-d embeddings in 0.26s (total=3).
+2026-11-18 16:27:29 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:30 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:30 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:30 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:30 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:30 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:30 | INFO     | src.embedder | Encoded batch 1-2 / 6
+2026-11-18 16:27:30 | INFO     | src.embedder | Encoded batch 3-4 / 6
+2026-11-18 16:27:30 | INFO     | src.embedder | Encoded batch 5-6 / 6
+2026-11-18 16:27:30 | INFO     | src.embedder | Generated 6 new 8-d embeddings in 0.06s (total=6).
+2026-11-18 16:27:31 | INFO     | src.clustering | ClusterRun #1 | k=2 | silhouette=0.5556 | inertia=2.00 | time=1.179s
+2026-11-18 16:27:32 | INFO     | src.clustering | ClusterRun #2 | k=3 | silhouette=1.0000 | inertia=0.00 | time=0.720s
+2026-11-18 16:27:32 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 16:27:32 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:32 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 16:27:32 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=3, max_records=6
+2026-11-18 16:27:32 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-11-18 16:27:32 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-11-18 16:27:32 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-11-18 16:27:32 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 16:27:32 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=0, duplicates=3, rejected=0
+2026-11-18 17:07:46 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:math.OC)', start=0, page_size=100, max_records=3
+2026-11-18 17:07:46 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:46 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:46 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:46 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:46 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:46 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:46 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-11-18 17:07:46 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-11-18 17:07:46 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-11-18 17:07:46 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:46 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=0, duplicates=3, rejected=0
+2026-11-18 17:07:47 | INFO     | src.ingest | Starting ingestion: query='cat:cs.AI', start=0, page_size=100, max_records=1
+2026-11-18 17:07:47 | WARNING  | src.ingest | Rejected malformed record arxiv_id='2601.99999': Empty abstract
+2026-11-18 17:07:47 | INFO     | src.ingest | Reached end of available results (1).
+2026-11-18 17:07:47 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=1, inserted=0, duplicates=0, rejected=1
+2026-11-18 17:07:47 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:47 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:47 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:47 | INFO     | src.embedder | Encoded batch 1-2 / 3
+2026-11-18 17:07:47 | INFO     | src.embedder | Encoded batch 3-3 / 3
+2026-11-18 17:07:47 | INFO     | src.embedder | Generated 3 new 8-d embeddings in 0.30s (total=3).
+2026-11-18 17:07:48 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:48 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:48 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:48 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:48 | INFO     | src.ingest | Reached end of available results (3).
+2026-11-18 17:07:48 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 1-2 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 3-4 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Encoded batch 5-6 / 6
+2026-11-18 17:07:48 | INFO     | src.embedder | Generated 6 new 8-d embeddings in 0.06s (total=6).
+2026-11-18 17:07:49 | INFO     | src.clustering | ClusterRun #1 | k=2 | silhouette=0.5556 | inertia=2.00 | time=0.714s
+2026-11-18 17:07:49 | INFO     | src.clustering | ClusterRun #2 | k=3 | silhouette=1.0000 | inertia=0.00 | time=0.103s
+2026-11-18 17:07:49 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-11-18 17:07:49 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-11-18 17:07:49 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=3, max_records=6
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-11-18 17:07:49 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-11-18 17:07:50 | INFO     | src.ingest | Reached end of available results (6).
+2026-11-18 17:07:50 | INFO     | src.ingest | Ingestion complete: pages=2, fetched=6, inserted=3, duplicates=3, rejected=0
+2026-11-18 18:52:51 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:cs.CL OR cat:cs.AI OR cat:cs.CC OR cat:math.OC) AND submittedDate:[202601010000 TO 202611152359]', start=0, page_size=100, max_records=400
+2026-11-18 18:53:31 | INFO     | src.ingest | Ingestion complete: pages=4, fetched=400, inserted=400, duplicates=0, rejected=0
+2026-11-18 18:58:57 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+2026-11-18 19:03:38 | INFO     | src.embedder | Encoded batch 1-16 / 400
+2026-11-18 19:04:25 | INFO     | src.embedder | Encoded batch 17-32 / 400
+2026-11-18 19:05:07 | INFO     | src.embedder | Encoded batch 33-48 / 400
+2026-11-18 19:05:54 | INFO     | src.embedder | Encoded batch 49-64 / 400
+2026-11-18 19:07:00 | INFO     | src.embedder | Encoded batch 65-80 / 400
+2026-11-18 19:08:06 | INFO     | src.embedder | Encoded batch 81-96 / 400
+2026-11-18 19:08:55 | INFO     | src.embedder | Encoded batch 97-112 / 400
+2026-11-18 19:09:38 | INFO     | src.embedder | Encoded batch 113-128 / 400
+2026-11-18 19:10:31 | INFO     | src.embedder | Encoded batch 129-144 / 400
+2026-11-18 19:11:26 | INFO     | src.embedder | Encoded batch 145-160 / 400
+2026-11-18 19:12:16 | INFO     | src.embedder | Encoded batch 161-176 / 400
+2026-11-18 19:13:13 | INFO     | src.embedder | Encoded batch 177-192 / 400
+2026-11-18 19:13:47 | INFO     | src.embedder | Encoded batch 193-208 / 400
+2026-11-18 19:14:27 | INFO     | src.embedder | Encoded batch 209-224 / 400
+2026-11-18 19:15:10 | INFO     | src.embedder | Encoded batch 225-240 / 400
+2026-11-18 20:20:21 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+2026-11-18 20:21:27 | INFO     | src.embedder | Saved batch 1-4 / 400 (total stored=4)
+2026-11-18 20:21:40 | INFO     | src.embedder | Saved batch 5-8 / 400 (total stored=8)
+2026-11-18 20:21:47 | INFO     | src.embedder | Saved batch 9-12 / 400 (total stored=12)
+2026-11-18 20:21:54 | INFO     | src.embedder | Saved batch 13-16 / 400 (total stored=16)
+2026-11-18 20:22:02 | INFO     | src.embedder | Saved batch 17-20 / 400 (total stored=20)
+2026-11-18 20:22:14 | INFO     | src.embedder | Saved batch 21-24 / 400 (total stored=24)
+2026-11-18 20:22:22 | INFO     | src.embedder | Saved batch 25-28 / 400 (total stored=28)
+2026-11-18 20:22:34 | INFO     | src.embedder | Saved batch 29-32 / 400 (total stored=32)
+2026-11-18 20:23:06 | INFO     | src.embedder | Saved batch 33-36 / 400 (total stored=36)
+2026-11-18 20:23:40 | INFO     | src.embedder | Saved batch 37-40 / 400 (total stored=40)
+2026-11-18 20:23:57 | INFO     | src.embedder | Saved batch 41-44 / 400 (total stored=44)
+2026-11-18 20:24:08 | INFO     | src.embedder | Saved batch 45-48 / 400 (total stored=48)
+2026-11-18 20:24:16 | INFO     | src.embedder | Saved batch 49-52 / 400 (total stored=52)
+2026-11-18 20:24:27 | INFO     | src.embedder | Saved batch 53-56 / 400 (total stored=56)
+2026-11-18 20:24:38 | INFO     | src.embedder | Saved batch 57-60 / 400 (total stored=60)
+2026-11-18 20:24:50 | INFO     | src.embedder | Saved batch 61-64 / 400 (total stored=64)
+2026-11-18 20:25:01 | INFO     | src.embedder | Saved batch 65-68 / 400 (total stored=68)
+2026-11-18 20:25:11 | INFO     | src.embedder | Saved batch 69-72 / 400 (total stored=72)
+2026-11-18 20:25:24 | INFO     | src.embedder | Saved batch 73-76 / 400 (total stored=76)
+2026-11-18 20:25:40 | INFO     | src.embedder | Saved batch 77-80 / 400 (total stored=80)
+2026-11-18 20:25:51 | INFO     | src.embedder | Saved batch 81-84 / 400 (total stored=84)
+2026-11-18 20:26:07 | INFO     | src.embedder | Saved batch 85-88 / 400 (total stored=88)
+2026-11-18 20:26:18 | INFO     | src.embedder | Saved batch 89-92 / 400 (total stored=92)
+2026-11-18 20:26:26 | INFO     | src.embedder | Saved batch 93-96 / 400 (total stored=96)
+2026-11-18 20:26:36 | INFO     | src.embedder | Saved batch 97-100 / 400 (total stored=100)
+2026-11-18 20:26:45 | INFO     | src.embedder | Saved batch 101-104 / 400 (total stored=104)
+2026-11-18 20:26:59 | INFO     | src.embedder | Saved batch 105-108 / 400 (total stored=108)
+2026-11-18 20:27:10 | INFO     | src.embedder | Saved batch 109-112 / 400 (total stored=112)
+2026-11-18 20:27:20 | INFO     | src.embedder | Saved batch 113-116 / 400 (total stored=116)
+2026-11-18 20:27:30 | INFO     | src.embedder | Saved batch 117-120 / 400 (total stored=120)
+2026-11-18 20:27:40 | INFO     | src.embedder | Saved batch 121-124 / 400 (total stored=124)
+2026-11-18 20:27:54 | INFO     | src.embedder | Saved batch 125-128 / 400 (total stored=128)
+2026-11-18 20:28:03 | INFO     | src.embedder | Saved batch 129-132 / 400 (total stored=132)
+2026-11-18 20:28:14 | INFO     | src.embedder | Saved batch 133-136 / 400 (total stored=136)
+2026-11-18 20:28:26 | INFO     | src.embedder | Saved batch 137-140 / 400 (total stored=140)
+2026-11-18 20:28:38 | INFO     | src.embedder | Saved batch 141-144 / 400 (total stored=144)
+2026-11-18 20:28:50 | INFO     | src.embedder | Saved batch 145-148 / 400 (total stored=148)
+2026-11-18 20:29:01 | INFO     | src.embedder | Saved batch 149-152 / 400 (total stored=152)
+2026-11-18 20:29:16 | INFO     | src.embedder | Saved batch 153-156 / 400 (total stored=156)
+2026-11-18 20:29:33 | INFO     | src.embedder | Saved batch 157-160 / 400 (total stored=160)
+2026-11-18 20:29:48 | INFO     | src.embedder | Saved batch 161-164 / 400 (total stored=164)
+2026-11-18 20:29:59 | INFO     | src.embedder | Saved batch 165-168 / 400 (total stored=168)
+2026-11-18 20:30:12 | INFO     | src.embedder | Saved batch 169-172 / 400 (total stored=172)
+2026-11-18 20:30:26 | INFO     | src.embedder | Saved batch 173-176 / 400 (total stored=176)
+2026-11-18 20:30:34 | INFO     | src.embedder | Saved batch 177-180 / 400 (total stored=180)
+2026-11-18 20:30:44 | INFO     | src.embedder | Saved batch 181-184 / 400 (total stored=184)
+2026-11-18 20:30:53 | INFO     | src.embedder | Saved batch 185-188 / 400 (total stored=188)
+2026-11-18 20:31:04 | INFO     | src.embedder | Saved batch 189-192 / 400 (total stored=192)
+2026-11-18 20:31:15 | INFO     | src.embedder | Saved batch 193-196 / 400 (total stored=196)
+2026-11-18 20:31:29 | INFO     | src.embedder | Saved batch 197-200 / 400 (total stored=200)
+2026-11-18 20:31:42 | INFO     | src.embedder | Saved batch 201-204 / 400 (total stored=204)
+2026-11-18 20:32:01 | INFO     | src.embedder | Saved batch 205-208 / 400 (total stored=208)
+2026-11-18 20:32:11 | INFO     | src.embedder | Saved batch 209-212 / 400 (total stored=212)
+2026-11-18 20:32:20 | INFO     | src.embedder | Saved batch 213-216 / 400 (total stored=216)
+2026-11-18 20:32:37 | INFO     | src.embedder | Saved batch 217-220 / 400 (total stored=220)
+2026-11-18 20:32:51 | INFO     | src.embedder | Saved batch 221-224 / 400 (total stored=224)
+2026-11-18 20:33:06 | INFO     | src.embedder | Saved batch 225-228 / 400 (total stored=228)
+2026-11-18 20:33:24 | INFO     | src.embedder | Saved batch 229-232 / 400 (total stored=232)
+2026-11-18 20:33:39 | INFO     | src.embedder | Saved batch 233-236 / 400 (total stored=236)
+2026-11-18 20:34:35 | INFO     | src.embedder | Saved batch 237-240 / 400 (total stored=240)
+2026-11-18 20:35:27 | INFO     | src.embedder | Saved batch 241-244 / 400 (total stored=244)
+2026-11-18 20:35:45 | INFO     | src.embedder | Saved batch 245-248 / 400 (total stored=248)
+2026-11-18 20:35:58 | INFO     | src.embedder | Saved batch 249-252 / 400 (total stored=252)
+2026-11-18 20:36:06 | INFO     | src.embedder | Saved batch 253-256 / 400 (total stored=256)
+2026-11-18 20:36:16 | INFO     | src.embedder | Saved batch 257-260 / 400 (total stored=260)
+2026-11-18 20:36:27 | INFO     | src.embedder | Saved batch 261-264 / 400 (total stored=264)
+2026-11-18 20:36:38 | INFO     | src.embedder | Saved batch 265-268 / 400 (total stored=268)
+2026-11-18 20:36:54 | INFO     | src.embedder | Saved batch 269-272 / 400 (total stored=272)
+2026-11-18 20:37:06 | INFO     | src.embedder | Saved batch 273-276 / 400 (total stored=276)
+2026-11-18 20:37:16 | INFO     | src.embedder | Saved batch 277-280 / 400 (total stored=280)
+2026-11-18 20:37:24 | INFO     | src.embedder | Saved batch 281-284 / 400 (total stored=284)
+2026-11-18 20:37:32 | INFO     | src.embedder | Saved batch 285-288 / 400 (total stored=288)
+2026-11-18 20:37:39 | INFO     | src.embedder | Saved batch 289-292 / 400 (total stored=292)
+2026-11-18 20:37:49 | INFO     | src.embedder | Saved batch 293-296 / 400 (total stored=296)
+2026-11-18 20:38:03 | INFO     | src.embedder | Saved batch 297-300 / 400 (total stored=300)
+2026-11-18 20:38:20 | INFO     | src.embedder | Saved batch 301-304 / 400 (total stored=304)
+2026-11-18 20:38:29 | INFO     | src.embedder | Saved batch 305-308 / 400 (total stored=308)
+2026-11-18 20:38:42 | INFO     | src.embedder | Saved batch 309-312 / 400 (total stored=312)
+2026-11-18 20:39:08 | INFO     | src.embedder | Saved batch 313-316 / 400 (total stored=316)
+2026-11-18 20:39:31 | INFO     | src.embedder | Saved batch 317-320 / 400 (total stored=320)
+2026-11-18 20:39:43 | INFO     | src.embedder | Saved batch 321-324 / 400 (total stored=324)
+2026-11-18 20:39:54 | INFO     | src.embedder | Saved batch 325-328 / 400 (total stored=328)
+2026-11-18 20:40:04 | INFO     | src.embedder | Saved batch 329-332 / 400 (total stored=332)
+2026-11-18 20:40:12 | INFO     | src.embedder | Saved batch 333-336 / 400 (total stored=336)
+2026-11-18 20:40:21 | INFO     | src.embedder | Saved batch 337-340 / 400 (total stored=340)
+2026-11-18 20:40:28 | INFO     | src.embedder | Saved batch 341-344 / 400 (total stored=344)
+2026-11-18 20:40:36 | INFO     | src.embedder | Saved batch 345-348 / 400 (total stored=348)
+2026-11-18 20:40:43 | INFO     | src.embedder | Saved batch 349-352 / 400 (total stored=352)
+2026-11-18 20:40:50 | INFO     | src.embedder | Saved batch 353-356 / 400 (total stored=356)
+2026-11-18 20:41:00 | INFO     | src.embedder | Saved batch 357-360 / 400 (total stored=360)
+2026-11-18 20:41:10 | INFO     | src.embedder | Saved batch 361-364 / 400 (total stored=364)
+2026-11-18 20:41:18 | INFO     | src.embedder | Saved batch 365-368 / 400 (total stored=368)
+2026-11-18 20:41:27 | INFO     | src.embedder | Saved batch 369-372 / 400 (total stored=372)
+2026-11-18 20:41:41 | INFO     | src.embedder | Saved batch 373-376 / 400 (total stored=376)
+2026-11-18 20:41:51 | INFO     | src.embedder | Saved batch 377-380 / 400 (total stored=380)
+2026-11-18 20:42:03 | INFO     | src.embedder | Saved batch 381-384 / 400 (total stored=384)
+2026-11-18 20:42:14 | INFO     | src.embedder | Saved batch 385-388 / 400 (total stored=388)
+2026-11-18 20:42:24 | INFO     | src.embedder | Saved batch 389-392 / 400 (total stored=392)
+2026-11-18 20:42:37 | INFO     | src.embedder | Saved batch 393-396 / 400 (total stored=396)
+2026-11-18 20:42:46 | INFO     | src.embedder | Saved batch 397-400 / 400 (total stored=400)
+2026-11-18 20:42:46 | INFO     | src.embedder | Generated 400 new 768-d embeddings in 1292.93s (total=400).
+2026-11-18 21:01:56 | INFO     | src.clustering | ClusterRun #1 | k=4 | silhouette=0.0484 | inertia=48.46 | time=3.197s
+2026-11-18 21:01:58 | INFO     | src.clustering | ClusterRun #2 | k=6 | silhouette=0.0423 | inertia=46.67 | time=1.859s
+2026-11-18 21:02:00 | INFO     | src.clustering | ClusterRun #3 | k=8 | silhouette=0.0386 | inertia=45.34 | time=2.631s
+2026-11-18 21:02:03 | INFO     | src.clustering | ClusterRun #4 | k=10 | silhouette=0.0397 | inertia=44.25 | time=2.553s
+2026-11-18 21:02:06 | INFO     | src.clustering | ClusterRun #5 | k=12 | silhouette=0.0351 | inertia=43.47 | time=2.804s
+2026-11-18 21:16:29 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+2026-11-18 21:23:42 | INFO     | src.clustering | ClusterRun #6 | k=4 | silhouette=0.0484 | inertia=48.46 | time=0.793s
+2026-11-18 21:23:43 | INFO     | src.clustering | ClusterRun #7 | k=6 | silhouette=0.0423 | inertia=46.67 | time=0.995s
+2026-11-18 21:23:44 | INFO     | src.clustering | ClusterRun #8 | k=8 | silhouette=0.0386 | inertia=45.34 | time=1.120s
+2026-11-18 21:23:45 | INFO     | src.clustering | ClusterRun #9 | k=10 | silhouette=0.0397 | inertia=44.25 | time=1.413s
+2026-11-18 21:23:47 | INFO     | src.clustering | ClusterRun #10 | k=12 | silhouette=0.0351 | inertia=43.47 | time=1.454s
+2026-11-18 21:24:20 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
