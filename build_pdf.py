@@ -728,7 +728,7 @@ def build_story(
         styles["TitleCenter"],
     )
     story.append(Spacer(1, 1.8 * cm))
-    add_p(story, "<b>BY</b><br/>KARIUKI JOSECK<br/>REG. NO. BSCCS/2024/74104", styles["TitleSub"])
+    add_p(story, "<b>BY</b><br/>JOSECK KARIUKI KIMOTHO<br/>REG. NO. BSCCS/2024/74104", styles["TitleSub"])
     story.append(Spacer(1, 2.0 * cm))
     add_p(
         story,
@@ -748,7 +748,7 @@ def build_story(
     )
     story.append(Spacer(1, 1.0 * cm))
     add_p(story, "Signature: ___________________________________", SB)
-    add_p(story, "Name: Kariuki Joseck", SB)
+    add_p(story, "Name: Joseck Kariuki Kimotho", SB)
     add_p(story, "Reg. No.: BSCCS/2024/74104", SB)
     add_p(story, "Date: _______________________________________", SB)
     story.append(Spacer(1, 1.4 * cm))
