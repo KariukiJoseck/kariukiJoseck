@@ -305,3 +305,89 @@
 2026-12-11 08:28:47 | INFO     | src.ingest | Reached end of available results (6).
 2026-12-11 08:28:47 | INFO     | src.ingest | Ingestion complete: pages=2, fetched=6, inserted=3, duplicates=3, rejected=0
 2026-12-11 08:31:18 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+2026-12-13 20:26:20 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:math.OC)', start=0, page_size=100, max_records=3
+2026-12-13 20:26:21 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:21 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:21 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:21 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:21 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:21 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:21 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-12-13 20:26:21 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-12-13 20:26:21 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-12-13 20:26:21 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:21 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=0, duplicates=3, rejected=0
+2026-12-13 20:26:21 | INFO     | src.ingest | Starting ingestion: query='cat:cs.AI', start=0, page_size=100, max_records=1
+2026-12-13 20:26:21 | WARNING  | src.ingest | Rejected malformed record arxiv_id='2601.99999': Empty abstract
+2026-12-13 20:26:21 | INFO     | src.ingest | Reached end of available results (1).
+2026-12-13 20:26:21 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=1, inserted=0, duplicates=0, rejected=1
+2026-12-13 20:26:21 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:21 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:21 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:22 | INFO     | src.embedder | Saved batch 1-2 / 3 (total stored=2)
+2026-12-13 20:26:23 | INFO     | src.embedder | Saved batch 3-3 / 3 (total stored=3)
+2026-12-13 20:26:23 | INFO     | src.embedder | Generated 3 new 8-d embeddings in 1.23s (total=3).
+2026-12-13 20:26:24 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:26 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:26 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:26 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:26 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:26:26 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:26 | INFO     | src.embedder | Saved batch 1-2 / 6 (total stored=2)
+2026-12-13 20:26:27 | INFO     | src.embedder | Saved batch 3-4 / 6 (total stored=4)
+2026-12-13 20:26:27 | INFO     | src.embedder | Saved batch 5-6 / 6 (total stored=6)
+2026-12-13 20:26:27 | INFO     | src.embedder | Generated 6 new 8-d embeddings in 1.04s (total=6).
+2026-12-13 20:26:28 | INFO     | src.clustering | ClusterRun #1 | k=2 | silhouette=0.5556 | inertia=2.00 | time=0.461s
+2026-12-13 20:26:28 | INFO     | src.clustering | ClusterRun #2 | k=3 | silhouette=1.0000 | inertia=0.00 | time=0.097s
+2026-12-13 20:26:28 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:26:28 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:26:28 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=3, max_records=6
+2026-12-13 20:26:28 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-12-13 20:26:28 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-12-13 20:26:28 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-12-13 20:26:28 | INFO     | src.ingest | Reached end of available results (6).
+2026-12-13 20:26:28 | INFO     | src.ingest | Ingestion complete: pages=2, fetched=6, inserted=3, duplicates=3, rejected=0
+2026-12-13 20:39:04 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
+2026-12-13 20:51:34 | INFO     | src.ingest | Starting ingestion: query='(cat:cs.LG OR cat:math.OC)', start=0, page_size=100, max_records=3
+2026-12-13 20:51:35 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:35 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:35 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:35 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:35 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:35 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:35 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-12-13 20:51:35 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-12-13 20:51:35 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-12-13 20:51:35 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:35 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=0, duplicates=3, rejected=0
+2026-12-13 20:51:35 | INFO     | src.ingest | Starting ingestion: query='cat:cs.AI', start=0, page_size=100, max_records=1
+2026-12-13 20:51:35 | WARNING  | src.ingest | Rejected malformed record arxiv_id='2601.99999': Empty abstract
+2026-12-13 20:51:35 | INFO     | src.ingest | Reached end of available results (1).
+2026-12-13 20:51:35 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=1, inserted=0, duplicates=0, rejected=1
+2026-12-13 20:51:36 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:36 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:36 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:37 | INFO     | src.embedder | Saved batch 1-2 / 3 (total stored=2)
+2026-12-13 20:51:37 | INFO     | src.embedder | Saved batch 3-3 / 3 (total stored=3)
+2026-12-13 20:51:37 | INFO     | src.embedder | Generated 3 new 8-d embeddings in 1.59s (total=3).
+2026-12-13 20:51:37 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:38 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:38 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:38 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:38 | INFO     | src.ingest | Reached end of available results (3).
+2026-12-13 20:51:38 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:38 | INFO     | src.embedder | Saved batch 1-2 / 6 (total stored=2)
+2026-12-13 20:51:38 | INFO     | src.embedder | Saved batch 3-4 / 6 (total stored=4)
+2026-12-13 20:51:39 | INFO     | src.embedder | Saved batch 5-6 / 6 (total stored=6)
+2026-12-13 20:51:39 | INFO     | src.embedder | Generated 6 new 8-d embeddings in 1.16s (total=6).
+2026-12-13 20:51:42 | INFO     | src.clustering | ClusterRun #1 | k=2 | silhouette=0.5556 | inertia=2.00 | time=3.208s
+2026-12-13 20:51:42 | INFO     | src.clustering | ClusterRun #2 | k=3 | silhouette=1.0000 | inertia=0.00 | time=0.131s
+2026-12-13 20:51:43 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=100, max_records=3
+2026-12-13 20:51:43 | INFO     | src.ingest | Ingestion complete: pages=1, fetched=3, inserted=3, duplicates=0, rejected=0
+2026-12-13 20:51:43 | INFO     | src.ingest | Starting ingestion: query='cat:cs.LG', start=0, page_size=3, max_records=6
+2026-12-13 20:51:43 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00001'
+2026-12-13 20:51:43 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00002'
+2026-12-13 20:51:43 | INFO     | src.ingest | Skipped duplicate record arxiv_id='2601.00003'
+2026-12-13 20:51:43 | INFO     | src.ingest | Reached end of available results (6).
+2026-12-13 20:51:43 | INFO     | src.ingest | Ingestion complete: pages=2, fetched=6, inserted=3, duplicates=3, rejected=0
+2026-12-13 20:53:09 | INFO     | src.embedder | Loading model 'allenai/scibert_scivocab_uncased' on device 'cpu'...
